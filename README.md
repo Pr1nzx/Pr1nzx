@@ -12,7 +12,7 @@
 
 ### Quick snapshot
 - 🌍 Based in Indonesia, shipping things for the web and mobile.
-- 💻 Portfolio: [dapriportofolio.vercel.app](https://dapriportofolio.vercel.app/)
+- 💻 Portfolio: [dapriaja.my.id)
 - 💬 Ask me about building privacy-aware ML pipelines, backend with Node/Laravel, or tailoring design systems.
 
 ---
